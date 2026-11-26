@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "electronic-team",
+  "owner": {
+    "name": "Electronic Team, Inc.",
+    "url": "https://www.electronic.us/"
+  },
+  "description": "Agent skills for serial ports (COM, UART, RS-232/485) from Electronic Team: capture traffic, virtual port sandboxes and network sharing via Serial Port Monitor, Virtual Serial Port Driver and Serial to Ethernet Connector.",
+  "plugins": [
+    {
+      "name": "serial-agent-toolkit",
+      "source": ".",
+      "category": "development",
+      "description": "Give your AI agent a serial port: capture COM traffic with Serial Port Monitor, build virtual port sandboxes with Virtual Serial Port Driver, and reach remote serial devices with Serial to Ethernet Connector."
+    }
+  ]
+}
