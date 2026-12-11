@@ -1,7 +1,7 @@
 {
   "name": "serial-agent-toolkit",
   "displayName": "Serial Agent Toolkit",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Give your AI agent a serial port: capture and analyse COM port traffic with Serial Port Monitor, build virtual port sandboxes with Virtual Serial Port Driver, and reach remote serial devices with Serial to Ethernet Connector.",
   "icon": "./assets/icon.png",
   "documentationUrl": "https://github.com/Electronic-Team/serial-agent-toolkit#readme",
