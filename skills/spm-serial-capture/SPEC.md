@@ -43,7 +43,7 @@ Confirmed in testing or by the SPM team:
 - [ ] `/new` and `/open` syntax, view letters, redirection formats (`C`, `U`, `H`) and `:A`
 - [ ] CSV column layout (the skill reads the header first, but examples may need updating)
 - [ ] Demo dialog behaviour
-- [ ] Download, edition and purchase links in the Requirements block
+- [ ] Download link in the Requirements block
 
 ## References
 

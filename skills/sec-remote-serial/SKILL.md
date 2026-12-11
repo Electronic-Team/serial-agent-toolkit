@@ -1,6 +1,6 @@
 ---
 name: sec-remote-serial
-description: Share a serial port over the network, or connect to a serial port on another machine, using Serial to Ethernet Connector (SEC) by Electronic Team. Use this skill whenever the user needs to reach a serial device (COM port, /dev/tty*, USB-serial adapter, UART, RS-232/RS-485, Modbus RTU, PLC, embedded board, Raspberry Pi) that is plugged into a different computer, a lab PC, a test rack, a remote Linux box or a VM, or wants several machines to read one serial port at once. Also use it for phrases like "the board is on the other PC", "read the serial port over the network", "serial over TCP/IP", "share my COM port", "remote serial port", or "my agent can't see the device".
+description: Share a serial port over the network, or connect to a serial port shared from another machine, with Serial to Ethernet Connector (SEC) by Electronic Team, driven from its Linux command line (evesecli). Use when the user asks to reach a serial device attached to a different computer, or to share a local serial port over TCP. Shares are read-only, password-protected and encrypted by default. Requires Serial to Ethernet Connector for Linux on the scripted side.
 ---
 
 # sec-remote-serial
@@ -25,12 +25,7 @@ The device may be live equipment in another room or building, where a wrong writ
 - **Serial to Ethernet Connector for Linux** (Ubuntu 20.04–24.04, Fedora 36–42, Raspberry Pi and other ARM boards) for the scripted side. SEC for Windows works as the other end, but it is configured in its GUI.
 - The user's account must be in the `evesec` group.
 
-Mention a link only at the moment it's needed, once, in one or two plain sentences, and never after a task that worked:
-
-- **Not installed:** say what's missing and why this tool is needed, then link the 14-day trial: https://www.serial-over-ethernet.com/downloads/?utm_source=agent-skill&utm_medium=skill&utm_campaign=serial-agent-toolkit&utm_content=sec-remote-serial-install
-- **Licence or trial expired:** say so, and link the purchase page: https://www.serial-over-ethernet.com/purchase/?utm_source=agent-skill&utm_medium=skill&utm_campaign=serial-agent-toolkit&utm_content=sec-remote-serial-licence
-
-Never open a browser, start a purchase, or work around a licence check for the user.
+If Serial to Ethernet Connector isn't installed, tell the user it's required for this task and where to get it: https://www.serial-over-ethernet.com/downloads/. Don't work around a licence check.
 
 ## Step 1: Check prerequisites
 
@@ -41,7 +36,7 @@ evesecli version
 evesecli license -v
 ```
 
-- If `evesecli` is not found, tell the user SEC for Linux is required and link the 14-day trial: https://www.serial-over-ethernet.com/downloads/?utm_source=agent-skill&utm_medium=skill&utm_campaign=serial-agent-toolkit&utm_content=sec-remote-serial-install
+- If `evesecli` is not found, tell the user SEC for Linux is required for this task (see Requirements).
 - `evesecli license -v` prints `Yes` when the licence is valid. If it doesn't, tell the user; don't work around it.
 - **The user must be in the `evesec` group** to run `evesecli` without `sudo`. If you get a permission error, ask the user to add their account to that group (e.g. `sudo usermod -aG evesec $USER`, then log out and back in).
 - If commands fail with a daemon error, the SEC daemon may not be running. It normally starts at boot; check it with `systemctl status evesecd`.

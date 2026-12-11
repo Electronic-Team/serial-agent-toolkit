@@ -41,7 +41,7 @@ Confirmed in testing:
 - [ ] Group name `evesec` and service name `evesecd`
 - [ ] Output of `license -v` and `list -s`
 - [ ] Exit codes on failure
-- [ ] Download and purchase links in the Requirements block
+- [ ] Download link in the Requirements block
 
 ## References
 

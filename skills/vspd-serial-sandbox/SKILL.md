@@ -1,6 +1,6 @@
 ---
 name: vspd-serial-sandbox
-description: Create virtual serial ports on Windows with Virtual Serial Port Driver (VSPD) by Electronic Team, so an agent can test serial code without touching real hardware, or share and split one real COM port between several applications. Use this skill whenever the user needs a virtual COM port pair, a fake serial device or test bench, a loopback port, or wants two programs (e.g. their terminal and an AI tool or serial MCP server) to use the same COM port at once. Also use it for phrases like "the port is busy", "COM port already in use", "I need a virtual serial port", "test without the device", "simulate a serial device", or "split my COM port".
+description: Create virtual COM port pairs and loopbacks on Windows with Virtual Serial Port Driver PRO by Electronic Team, or share or split a real COM port between applications with read-only access for the agent. Use when the user asks for a virtual serial port or a test port pair to run serial code without hardware, or needs two applications to use the same COM port. Requires Virtual Serial Port Driver PRO and administrator rights on Windows.
 ---
 
 # vspd-serial-sandbox
@@ -23,13 +23,7 @@ This skill drives `vspdpro_service.exe`, VSPD's command-line tool.
 - **Virtual Serial Port Driver PRO** on Windows (7–11, Server 2012–2022, Windows on ARM). PRO includes the command-line tool and the share and split bundles.
 - Every VSPD command needs administrator rights.
 
-Mention a link only at the moment it's needed, once, in one or two plain sentences, and never after a task that worked:
-
-- **Not installed:** say what's missing and why this tool is needed, then link the 14-day trial: https://www.virtual-serial-port.org/downloads.html?utm_source=agent-skill&utm_medium=skill&utm_campaign=serial-agent-toolkit&utm_content=vspd-serial-sandbox-install
-- **VSPD Standard is installed:** name the exact feature and edition, then link the editions and pricing: https://www.virtual-serial-port.org/purchase/vspdxp?utm_source=agent-skill&utm_medium=skill&utm_campaign=serial-agent-toolkit&utm_content=vspd-serial-sandbox-edition
-- **Licence or trial expired:** say so, and link the purchase page: https://www.virtual-serial-port.org/purchase/vspdxp?utm_source=agent-skill&utm_medium=skill&utm_campaign=serial-agent-toolkit&utm_content=vspd-serial-sandbox-licence
-
-Never open a browser, start a purchase, or work around a licence check for the user.
+If Virtual Serial Port Driver PRO isn't installed, tell the user it's required for this task and where to get it: https://www.virtual-serial-port.org/downloads.html. Don't work around a licence check.
 
 ## Step 1: Check prerequisites
 
@@ -41,7 +35,7 @@ $vspd
 ```
 
 - **This skill needs VSPD PRO**, which includes the command-line tool and the share and split bundles.
-- If `$vspd` is empty, ask the user where VSPD is installed. If it isn't installed, tell them VSPD PRO is required and link the 14-day trial: https://www.virtual-serial-port.org/downloads.html?utm_source=agent-skill&utm_medium=skill&utm_campaign=serial-agent-toolkit&utm_content=vspd-serial-sandbox-install
+- If `$vspd` is empty, ask the user where VSPD is installed. If it isn't installed, tell them VSPD PRO is required for this task (see Requirements).
 
 **Admin rights are required for every command.** `vspdpro_service.exe` only runs with administrator rights. In a normal terminal, Windows asks to elevate every time, and only the user can approve that prompt. So before you start:
 
@@ -145,4 +139,4 @@ To save or restore a configuration: `& $vspd backup C:\Temp\vspd.json` and `& $v
 ## Reference
 
 - Command-line options: https://help.electronic.us/support/solutions/articles/44002333909-command-line-options-of-virtual-serial-port-driver
-- Product and trial: https://www.virtual-serial-port.org/
+- Product: https://www.virtual-serial-port.org/

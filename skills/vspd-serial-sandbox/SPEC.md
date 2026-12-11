@@ -40,7 +40,7 @@ Confirmed in testing or by the VSPD team:
 - [ ] `set-share` rights values
 - [ ] Behaviour of `delete-bundle` on open ports
 - [ ] Whether VSPD Standard gains command-line access (version 11 ships Standard and PRO in one build)
-- [ ] Download, edition and purchase links in the Requirements block
+- [ ] Download link in the Requirements block
 
 ## References
 
