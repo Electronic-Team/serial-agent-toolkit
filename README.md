@@ -53,6 +53,10 @@ On Claude Code versions before 2.1.275, add the marketplace first, then install:
 
 Or manually: copy the folders from `skills/` into your agent's skills directory, for example `~/.claude/skills/` for Claude Code or `.agents/skills/` for agents that use the shared layout.
 
+### Claude plugin directory
+
+Serial Agent Toolkit is listed in [Claude's plugin directory](https://claude.ai/customize/plugins/id/fe325b6a-e7fc-450e-9cef-2b919fc4bbe1%40anthropic-plugin-directory). Add it there to use it in Claude Code, Cowork and the Claude apps.
+
 ## Try it without hardware
 
 You can test every skill without a physical serial device:
